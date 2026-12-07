@@ -1,5 +1,6 @@
 # Supply_Chain-Analytics
 Supply Chain Analytics Dashboard | Excel
+
 📌 Project Overview
 This project showcases an interactive Supply Chain Analytics Dashboard developed in Microsoft Excel to analyze logistics operations and business performance. The dashboard transforms raw supply chain data into meaningful insights using Excel's analytical and visualization capabilities, enabling data-driven decision-making.
 

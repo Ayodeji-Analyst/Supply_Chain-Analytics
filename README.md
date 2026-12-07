@@ -22,9 +22,13 @@ This project showcases an interactive Supply Chain Analytics Dashboard developed
  
 📊 Key Performance Indicators (KPIs)
  Total Revenue: $2,285,549.96
+ 
  Total Products Sold: 46,099
+ 
  Average Product Price: $49.46
+ 
  Total Suppliers: 100
+ 
  Average Shipping Time: 5.75 Days
  
 📈 Dashboard Insights
